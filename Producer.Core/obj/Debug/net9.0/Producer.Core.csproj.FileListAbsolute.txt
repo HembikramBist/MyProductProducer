@@ -1,0 +1,11 @@
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\bin\Debug\net9.0\Producer.Core.deps.json
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\bin\Debug\net9.0\Producer.Core.dll
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\bin\Debug\net9.0\Producer.Core.pdb
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\obj\Debug\net9.0\Producer.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\obj\Debug\net9.0\Producer.Core.AssemblyInfoInputs.cache
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\obj\Debug\net9.0\Producer.Core.AssemblyInfo.cs
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\obj\Debug\net9.0\Producer.Core.csproj.CoreCompileInputs.cache
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\obj\Debug\net9.0\Producer.Core.dll
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\obj\Debug\net9.0\refint\Producer.Core.dll
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\obj\Debug\net9.0\Producer.Core.pdb
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Core\obj\Debug\net9.0\ref\Producer.Core.dll

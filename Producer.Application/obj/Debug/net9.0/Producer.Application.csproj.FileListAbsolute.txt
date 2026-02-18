@@ -1,0 +1,15 @@
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\bin\Debug\net9.0\Producer.Application.deps.json
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\bin\Debug\net9.0\Producer.Application.dll
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\bin\Debug\net9.0\Producer.Application.pdb
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\bin\Debug\net9.0\Producer.Core.dll
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\bin\Debug\net9.0\Producer.Core.pdb
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\obj\Debug\net9.0\Producer.Application.csproj.AssemblyReference.cache
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\obj\Debug\net9.0\Producer.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\obj\Debug\net9.0\Producer.Application.AssemblyInfoInputs.cache
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\obj\Debug\net9.0\Producer.Application.AssemblyInfo.cs
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\obj\Debug\net9.0\Producer.Application.csproj.CoreCompileInputs.cache
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\obj\Debug\net9.0\Producer.740BEC28.Up2Date
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\obj\Debug\net9.0\Producer.Application.dll
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\obj\Debug\net9.0\refint\Producer.Application.dll
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\obj\Debug\net9.0\Producer.Application.pdb
+C:\Users\Hembikram\RiderProjects\Producer\Producer.Application\obj\Debug\net9.0\ref\Producer.Application.dll
